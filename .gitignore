@@ -1,5 +1,4 @@
 data/
-docker/
 *.csv
 *.parquet
 .ipynb_checkpoints/
