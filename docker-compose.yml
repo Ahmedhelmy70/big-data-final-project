@@ -1,0 +1,27 @@
+# Single-node (pseudo-distributed) Hadoop + YARN + Spark + JupyterLab
+# Works on Linux (Fedora) and Windows 11 (Docker Desktop + WSL2).
+services:
+  bigdata:
+    build: ./docker
+    image: bda-bigdata:1.0
+    container_name: bda-bigdata
+    hostname: bigdata
+    ports:
+      - "8888:8888"    # JupyterLab
+      - "9870:9870"    # HDFS NameNode UI
+      - "9864:9864"    # HDFS DataNode UI
+      - "8088:8088"    # YARN ResourceManager UI (MapReduce jobs)
+      - "19888:19888"  # MapReduce JobHistory UI
+      - "4040:4040"    # Spark UI (while a SparkSession is running)
+    environment:
+      JUPYTER_TOKEN: bda
+    volumes:
+      # Your repo -> /workspace. ":z" fixes SELinux on Fedora; harmless elsewhere.
+      - ./:/workspace:z
+      # HDFS blocks + NameNode metadata live in a named volume (survives restarts).
+      - hdfs-data:/hadoop-data
+    shm_size: "2gb"
+    restart: unless-stopped
+
+volumes:
+  hdfs-data:

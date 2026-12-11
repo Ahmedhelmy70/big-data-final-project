@@ -1,0 +1,6 @@
+# Force LF so scripts work inside Linux containers even when edited on Windows
+*.sh   text eol=lf
+*.py   text eol=lf
+*.xml  text eol=lf
+*.yml  text eol=lf
+Dockerfile text eol=lf
