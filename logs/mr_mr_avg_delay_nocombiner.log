@@ -1,0 +1,89 @@
+packageJobJar: [/tmp/hadoop-unjar8059832713295281857/] [] /tmp/streamjob12300310203330478104.jar tmpDir=null
+2026-12-13 16:16:08,943 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+2026-12-13 16:16:09,202 INFO client.DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at /0.0.0.0:8032
+2026-12-13 16:16:09,618 INFO mapreduce.JobResourceUploader: Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/root/.staging/job_1796946506290_0002
+2026-12-13 16:16:09,939 INFO mapred.FileInputFormat: Total input files to process : 1
+2026-12-13 16:16:10,451 INFO mapreduce.JobSubmitter: number of splits:5
+2026-12-13 16:16:10,692 INFO mapreduce.JobSubmitter: Submitting tokens for job: job_1796946506290_0002
+2026-12-13 16:16:10,692 INFO mapreduce.JobSubmitter: Executing with tokens: []
+2026-12-13 16:16:10,854 INFO conf.Configuration: resource-types.xml not found
+2026-12-13 16:16:10,854 INFO resource.ResourceUtils: Unable to find 'resource-types.xml'.
+2026-12-13 16:16:10,912 INFO impl.YarnClientImpl: Submitted application application_1796946506290_0002
+2026-12-13 16:16:10,964 INFO mapreduce.Job: The url to track the job: http://bigdata:8088/proxy/application_1796946506290_0002/
+2026-12-13 16:16:10,966 INFO mapreduce.Job: Running job: job_1796946506290_0002
+2026-12-13 16:16:18,184 INFO mapreduce.Job: Job job_1796946506290_0002 running in uber mode : false
+2026-12-13 16:16:18,184 INFO mapreduce.Job:  map 0% reduce 0%
+2026-12-13 16:16:36,476 INFO mapreduce.Job:  map 60% reduce 0%
+2026-12-13 16:16:47,625 INFO mapreduce.Job:  map 80% reduce 0%
+2026-12-13 16:16:52,651 INFO mapreduce.Job:  map 100% reduce 0%
+2026-12-13 16:16:56,668 INFO mapreduce.Job:  map 100% reduce 71%
+2026-12-13 16:17:02,692 INFO mapreduce.Job:  map 100% reduce 93%
+2026-12-13 16:17:03,695 INFO mapreduce.Job:  map 100% reduce 100%
+2026-12-13 16:17:03,699 INFO mapreduce.Job: Job job_1796946506290_0002 completed successfully
+2026-12-13 16:17:03,838 INFO mapreduce.Job: Counters: 57
+	File System Counters
+		FILE: Number of bytes read=58462765
+		FILE: Number of bytes written=118609375
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=592423445
+		HDFS: Number of bytes written=211
+		HDFS: Number of read operations=20
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=2
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters 
+		Killed map tasks=1
+		Launched map tasks=6
+		Launched reduce tasks=1
+		Data-local map tasks=6
+		Total time spent by all maps in occupied slots (ms)=154340
+		Total time spent by all reduces in occupied slots (ms)=48756
+		Total time spent by all map tasks (ms)=77170
+		Total time spent by all reduce tasks (ms)=24378
+		Total vcore-milliseconds taken by all map tasks=77170
+		Total vcore-milliseconds taken by all reduce tasks=24378
+		Total megabyte-milliseconds taken by all map tasks=79022080
+		Total megabyte-milliseconds taken by all reduce tasks=24963072
+	Map-Reduce Framework
+		Map input records=5819080
+		Map output records=5714008
+		Map output bytes=47034743
+		Map output materialized bytes=58462789
+		Input split bytes=470
+		Combine input records=0
+		Combine output records=0
+		Reduce input groups=14
+		Reduce shuffle bytes=58462789
+		Reduce input records=5714008
+		Reduce output records=14
+		Spilled Records=11428016
+		Shuffled Maps =5
+		Failed Shuffles=0
+		Merged Map outputs=5
+		GC time elapsed (ms)=616
+		CPU time spent (ms)=47980
+		Physical memory (bytes) snapshot=1869602816
+		Virtual memory (bytes) snapshot=16488587264
+		Total committed heap usage (bytes)=1402994688
+		Peak Map Physical memory (bytes)=344526848
+		Peak Map Virtual memory (bytes)=2755117056
+		Peak Reduce Physical memory (bytes)=297078784
+		Peak Reduce Virtual memory (bytes)=2768830464
+	BDA
+		skipped_empty_delay=105071
+		skipped_malformed=0
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters 
+		Bytes Read=592422975
+	File Output Format Counters 
+		Bytes Written=211
+2026-12-13 16:17:03,839 INFO streaming.StreamJob: Output directory: /output/mr_avg_delay
+WALL_TIME_MS=57317 MODE=nocombiner INPUT=/data/raw/flights.csv
