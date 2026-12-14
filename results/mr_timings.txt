@@ -16,3 +16,6 @@ WALL_TIME_MS=37124 MODE=combiner INPUT=/data/raw/flights_25pct.csv
 WALL_TIME_MS=43581 MODE=combiner INPUT=/data/raw/flights_50pct.csv
 WALL_TIME_MS=42942 MODE=combiner INPUT=/data/raw/flights_50pct.csv
 WALL_TIME_MS=47275 MODE=combiner INPUT=/data/raw/flights_50pct.csv
+WALL_TIME_MS=40916 MODE=combiner INPUT=/data/raw/flights.csv
+WALL_TIME_MS=42007 MODE=combiner INPUT=/data/raw/flights.csv
+WALL_TIME_MS=43800 MODE=combiner INPUT=/data/raw/flights.csv
